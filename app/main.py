@@ -1,8 +1,6 @@
 import gradio as gr
 import requests
-import os
 from fastapi import FastAPI
-from ollama import Client
 from dotenv import load_dotenv
 load_dotenv()
 LOCAL_OLLAMA_ENDPOINT = "http://localhost:11434/api/generate"
