@@ -4,7 +4,7 @@ from fastapi import FastAPI
 from dotenv import load_dotenv
 load_dotenv()
 LOCAL_OLLAMA_ENDPOINT = "http://localhost:11434/api/generate"
-MODEL_NAME = "qwen2.5-coder:7b" 
+MODEL_NAME = "qwen2.5:7b" 
 
 SYSTEM_PROMPT = "You are a helpful coding assistant. Give clear, correct code with short explanations."
 
