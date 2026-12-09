@@ -8,10 +8,10 @@ MODEL_NAME = "qwen2.5-coder:7b"
 
 SYSTEM_PROMPT = "You are a helpful coding assistant. Give clear, correct code with short explanations."
 
-def generate_text(prompt: str, model_name: str):
+def generate_text(prompt: str):
     if not prompt: return "Please enter a prompt."
 
-    data = { "model": model_name,
+    data = { "model": MODEL_NAME,
             "system": SYSTEM_PROMPT,
             "prompt": prompt, 
             "stream": False, 
